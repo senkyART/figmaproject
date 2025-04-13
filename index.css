@@ -2,7 +2,7 @@ body {
     margin: 0%;
     background-color: rgb(75, 175, 234);
 }
-.User ion-icon {
+.User  {
     display: none;
 }
 .name {
@@ -505,7 +505,9 @@ body {
         padding: 40px 19px;
         width: 97%;
     }
-  
+    .User{
+        display: block;
+    }
     .name {
         font-size: 77px;
     }
